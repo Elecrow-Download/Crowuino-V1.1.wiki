@@ -1,13 +1,19 @@
 Crowuino V1.1 is almost the same as Crowduino V1.0. It adds Wireless program funtion and improved a little that the RX and TX will be lighting when only plug 9v DC supply in the version 1.0. it will be lighting only when program the 328 now.
 The Crowduino is Arduino compatible board. Based on arduino Duemilanuve Schematic, 100% compatible to its existing program, shield and IDEs.
-it is a microcontroller board based on the ATmega328 (datasheet). It has 14 digital input/output pins (of which 6 can be used as PWM outputs), 6 analog inputs, a 16 MHz ceramic resonator, a USB connection, a power jack, an ICSP header, a reset button, and a XBee socket. It contains everything needed to support the microcontroller; simply connect it to a computer with a USB cable or power it with a AC-to-DC adapter or battery to get started.
+
+It is a microcontroller board based on the ATmega328 (datasheet). It has 14 digital input/output pins (of which 6 can be used as PWM outputs), 6 analog inputs, a 16 MHz ceramic resonator, a USB connection, a power jack, an ICSP header, a reset button, and a XBee socket. It contains everything needed to support the microcontroller; simply connect it to a computer with a USB cable or power it with a AC-to-DC adapter or battery to get started.
 Crowduino differs from all preceding boards in that it contains Shield and XBee socket . it adapts to all the shield that compatible with arduino Uno. it also adapts to the Xbee modules from Digi,and any module with the same footprint.
 
 Features:
+
 It contains Bee Shield that you can wireless communicate to the microcontroller
+
 Flat DC Jack.
+
 Inherits all of Arduino Duemilanuve's features.
+
 Compatible to Uno's pin layout, screw hole and dimensions.
+
 Evolved with SMD components.
 
 Interface Function:
@@ -15,24 +21,36 @@ Interface Function:
 ![2](https://www.elecrow.com/wiki/images/a/a3/Crowduino.png)
 
 Usage
+
 Except 100% compatible with Arduino,Crowduino has another funtion that it also adapts to the Xbee modules from Digi,and other Bee module with the same footprint.
+
 Wireless program
+
 Hardware needed:
+
 1. Crowduino V1.1
+
 2. Two XBee module.
+
 3. USBSerial Adapter.
 4. USB cable.
 
 ![3](https://www.elecrow.com/wiki/images/1/19/Hardware_needed.jpg)
 
+
 Software needed:
+
 1. Arduino IDE
+
 2. X-CUT software
 
+
 Configure the XBee Module
+
 Step 1. Configure the transmitter
 One XBee will act as the 'reset transmitter', it will be attached to the computer via USBSerial adapter and wireless send programming commands to the receiver. Lets set this one up first
 Connect XBee modem to your computer using USBSrial Adapter.
+
 Note: push the switch to 3V3.
 
 ![4](https://www.elecrow.com/wiki/images/thumb/4/42/Wireless_programing1.JPG/400px-Wireless_programing1.JPG)
@@ -64,6 +82,7 @@ And set the Digital IO change detect to FF. Technically you can set it to 0x08, 
 ![10](https://www.elecrow.com/wiki/images/c/c3/Wireless_programing7.gif)
 
 Then press the Write Button, the transmitter is set up to send the current status of pin D3 to any listening modems.
+
 Note: If one of the steps is set to wrong.press the restore button, then set all of the steps again.
 
 ![11](https://www.elecrow.com/wiki/images/b/bd/Wireless_programing8.jpg)
@@ -81,6 +100,7 @@ Click on the Port Settings tab, and click on Advanced...
 ![14](https://www.elecrow.com/wiki/images/a/a6/Wireless_programing11.jpg)
 
 Make sure Set RTS On Close is selected. Click OK.
+
 Step 2. Configure the receiver
 Now we will set up the other XBee so that it will listen to changes on pin D3. Connect it to the FTDI cable and read in the current configuration just like the first one.
 The PAN ID should match the transmitter's
